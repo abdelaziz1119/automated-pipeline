@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T23:14:38Z",
+  "timestamp": "2026-12-05T07:45:27Z",
   "status": "success",
   "used_llm": false,
   "data_source": "CoinGecko API",
@@ -10,5 +10,5 @@
     "cardano"
   ],
   "data_ok": true,
-  "summary": "Bitcoin: $44,309.00 (\u25bc 17.21% 24h)\nEthereum: $1,386.62 (\u25bc 14.73% 24h)\nSolana: $55.17 (\u25bc 20.42% 24h)\nCardano: $0.12 (\u25bc 17.12% 24h)\n\nOverall market sentiment: bearish (avg 24h change: -17.37%)"
+  "summary": "Bitcoin: $44,851.00 (\u25bc 12.23% 24h)\nEthereum: $1,410.06 (\u25bc 8.90% 24h)\nSolana: $57.66 (\u25bc 14.23% 24h)\nCardano: $0.12 (\u25bc 11.94% 24h)\n\nOverall market sentiment: bearish (avg 24h change: -11.83%)"
 }
